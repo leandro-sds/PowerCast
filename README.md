@@ -27,7 +27,7 @@ https://aka.ms/vc14/vc_redist.x64.exe
 - Suporte a plugins VST2 e VST3 e a placas ASIO.
 - Abas de playlist, pré-escuta, consulta de ouvintes, backup das configurações e guardião que reabre o programa se ele fechar sozinho.
 
-Todos os atalhos estão na ajuda do programa (tecla F1).
+O passo a passo completo está no [Manual](MANUAL.md). Os atalhos também ficam na ajuda do programa (tecla F1).
 
 ## Licença
 

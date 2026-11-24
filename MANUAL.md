@@ -1,0 +1,315 @@
+# Manual do PowerCast Studio
+
+Versão 1.0.0. Este manual explica como montar e colocar no ar a programação de uma rádio com o PowerCast Studio. Tudo pode ser feito pelo teclado, e o programa foi pensado para ser usado com leitor de telas, como o NVDA.
+
+A lista completa de atalhos fica no fim deste manual e também dentro do programa, na tecla F1.
+
+## Sumário
+
+1. Instalação
+2. Primeiros passos
+3. A janela principal
+4. Montando a programação
+5. Operando ao vivo
+6. Transmissão, gravação e relay
+7. Eventos agendados
+8. Volume e qualidade do som
+9. Não repetir artista nem música
+10. Outras configurações
+11. Dúvidas comuns
+12. Todos os atalhos
+
+## 1. Instalação
+
+1. Baixe o instalador na página de versões (Releases) deste repositório ou em www.leandross.com.br/PowerCast.
+2. Execute o instalador e siga as telas. Ele funciona no Windows 10 e 11 de 64 bits.
+3. O PowerCast precisa do Visual C++ da Microsoft atualizado. Se ele faltar no computador, ou for uma versão antiga demais, o instalador avisa no final e oferece abrir o link oficial: https://aka.ms/vc14/vc_redist.x64.exe. Baixe, execute e clique em Instalar. Se ele disser que já está instalado, escolha Reparar.
+
+Para atualizar, basta instalar a versão nova por cima. Suas playlists, configurações e eventos continuam.
+
+## 2. Primeiros passos
+
+Para colocar a rádio no ar pela primeira vez:
+
+1. **Escolha a placa de som.** Abra Programa, Configurações do programa (Ctrl+P). Em Dispositivos de áudio, escolha a placa de som de saída e o microfone. Trocar de dispositivo exige reiniciar o programa.
+2. **Cadastre o servidor de transmissão.** Abra Transmissão, Gerenciar encoders (Ctrl+G) e adicione um encoder com os dados que o seu provedor de streaming passou: protocolo (Icecast ou Shoutcast), servidor, porta, ponto de montagem, usuário, senha, bitrate e formato. Deixe marcado como ativo.
+3. **Monte a playlist.** Adicione músicas com Ctrl+F ou uma pasta aleatória com Ctrl+D.
+4. **Entre no ar.** Aperte Ctrl+E. O programa conecta os encoders ativos e, se nada estiver tocando, começa pelo primeiro item da playlist.
+
+## 3. A janela principal
+
+- **Lista de reprodução.** É onde fica a programação. A tecla F6 leva o foco direto para ela, de qualquer lugar da janela. Use as setas para cima e para baixo. No primeiro e no último item o programa toca um bipe, em vez de repetir a fala.
+- **Abas de playlist.** Ficam no topo da janela, como num navegador. Você pode ter várias playlists abertas, por exemplo uma para cada programa. Ctrl+Tab e Ctrl+Shift+Tab trocam a aba que você está vendo e editando. Só uma aba fica no ar por vez. Tocar com Enter um item de outra aba faz essa aba assumir o ar na hora, com fade. A tecla F4 cria, renomeia e remove abas.
+- **Controles de volume e equalizador.** Com Tab você chega aos controles de volume da trilha, volume do microfone e equalizador (graves, médios e agudos). Ajuste com as setas.
+- **Botão de entrada de linha.** Liga e desliga a mesa externa, se houver uma configurada. O atalho é Ctrl+L.
+
+Selecione um item antes de adicionar algo novo, seja faixa, pasta, lista, hora ou colagem. O novo item entra logo depois do selecionado, em vez de ir para o fim da lista.
+
+## 4. Montando a programação
+
+### Faixas
+
+Ctrl+F abre a janela para escolher arquivos de áudio. São aceitos MP3, OGG, Opus, WAV, FLAC, M4A, AAC, WMA, MP2, AIFF e APE. Um arquivo .seq escolhido aqui entra como um único bloco pronto.
+
+### Pasta aleatória
+
+Ctrl+D adiciona uma pasta. Cada vez que a programação chega nela, o programa sorteia uma música de dentro, incluindo as subpastas, seguindo as regras de não repetir artista e música (capítulo 9). Músicas novas colocadas na pasta entram no sorteio em até dois minutos.
+
+### Lista de inserção
+
+Ctrl+I cria uma lista com nome, por exemplo Comerciais ou Vinhetas, e você escolhe os arquivos dela. A lista entra na programação como um único item e tem três modos:
+
+- **Aleatório:** sorteia um item da lista a cada vez.
+- **Sequência:** toca todos os itens em ordem e depois volta para a programação. É o modo dos blocos de comerciais.
+- **Rotação:** toca um item por vez e avança para o próximo na vez seguinte. Bom para vinhetas de identificação, sem repetir sempre a mesma.
+
+### Comerciais
+
+Shift+C insere, logo depois do item selecionado, os comerciais do arquivo .seq já configurado. Ctrl+Shift+C escolhe ou troca esse arquivo.
+
+### Locução de hora certa
+
+Ctrl+H insere a hora certa na posição selecionada. Quando a programação chega nesse item, o programa procura na pasta de horas o arquivo do minuto exato, no formato 08H15M.mp3 (8 horas e 15 minutos, sempre com dois dígitos). Se não houver arquivo para aquele minuto, ele segue para o próximo item sem erro. Ctrl+Shift+H escolhe ou troca a pasta de horas.
+
+### Pontes
+
+As pontes são vinhetas curtas entre as músicas. Ctrl+F9 escolhe a pasta das pontes. F9 coloca uma ponte depois de cada música da playlist, ou só depois das músicas selecionadas, se houver seleção.
+
+### Pasta de fila
+
+Ctrl+U insere uma pasta de fila, que toca e apaga. Cada vez que a programação chega nela, toca o arquivo mais antigo e o apaga depois que termina de tocar. Serve para gravações de uso único, como recados e programas enviados por e-mail.
+
+### Comandos e pausas
+
+Ctrl+W insere um comando no meio da programação: conectar ou desconectar a transmissão, iniciar ou parar a gravação, abrir ou fechar o relay, ligar a entrada de linha, pausa de alguns segundos ou parar.
+
+### Organizar a lista
+
+- **Mover:** Alt+seta para cima ou para baixo move o item. Para mover para longe, recorte com Ctrl+X, selecione o destino e cole com Ctrl+V.
+- **Copiar e colar:** Ctrl+C e Ctrl+V.
+- **Remover:** Delete remove os itens selecionados. Ctrl+A seleciona todos.
+- **Renomear:** R ou Ctrl+Shift+R muda o nome que aparece na lista. O arquivo no disco e o título enviado aos ouvintes não mudam.
+- **Embaralhar:** Ctrl+B mistura as músicas (só as selecionadas, se houver; com a lista tocando, só as que vêm depois da atual). Ctrl+Shift+B desfaz.
+- **Menu do item:** a tecla Aplicações, ou Shift+F10, abre um menu com as ações do item selecionado.
+
+### Salvar e abrir playlists
+
+Ctrl+S salva a playlist. Você escolhe entre playlist padrão (.m3u8) ou lista de comerciais e sequência (.seq). Ctrl+O abre uma playlist para editar, trocando a lista atual pelos itens do arquivo.
+
+O PowerCast também lê playlists exportadas do RadioBOSS, incluindo pasta aleatória, hora certa, pausas, comandos, entrada de linha e relay.
+
+## 5. Operando ao vivo
+
+### Teclas de operação
+
+Funcionam com o foco na lista ou na janela, sem Ctrl:
+
+- **Enter** na lista: toca o item selecionado.
+- **P:** reproduz.
+- **S:** para com fade suave. Ctrl+ponto para na hora, sem fade.
+- **N:** próxima faixa. **A:** faixa anterior.
+- **M:** abre e fecha o microfone.
+- **T:** abaixa e restaura a trilha, para falar por cima.
+- **Vírgula e ponto:** abaixam e erguem o volume local. Esse volume é só do seu fone ou caixa e não vai ao ar.
+
+### Fila (tocar em seguida)
+
+Q coloca a faixa selecionada para tocar logo depois da atual. Selecione várias para enfileirar todas, na ordem. Ctrl+Q tira da fila.
+
+### Vinhetas rápidas
+
+As teclas 0 a 9, no teclado numérico ou na fileira de cima, tocam uma vinheta na hora, por cima do que está no ar, como um cart de estúdio. Apertar de novo a mesma tecla, com ela ainda tocando, corta a vinheta. Configure em Ctrl+J. Cada tecla pode ter:
+
+- um arquivo único;
+- uma lista de arquivos, que sorteia ou reveza entre eles;
+- uma pasta de mensagens, que toca o recado mais antigo e o apaga, ótima para recados de ouvintes.
+
+### Pré-escuta
+
+F7, na lista, toca o item selecionado só no seu fone, sem ir ao ar. Antes, escolha o dispositivo de pré-escuta em Configurações do programa. Ele precisa ser diferente da placa de som principal.
+
+### Informações faladas
+
+- **F2:** quanto falta para a faixa atual acabar.
+- **Shift+F2**, na lista: a que horas a faixa selecionada deve começar.
+- **F8:** a duração total da playlist e, se ela estiver no ar, quanto falta e a que horas termina.
+- **Shift+F8:** a situação geral, ou seja, o que está tocando, encoders conectados, gravação, relay e microfone.
+- **F5:** quantos ouvintes estão na rádio agora.
+
+## 6. Transmissão, gravação e relay
+
+### Encoders
+
+Em Ctrl+G você cadastra um ou mais servidores, por exemplo o do site e o de um aplicativo. Cada um tem servidor, porta, ponto de montagem, senha, bitrate, formato (MP3, ou AAC com o FFmpeg) e os dados que aparecem para os ouvintes: nome da rádio, gênero, descrição e site. Dentro dessa tela, Espaço marca o encoder como ativo e Enter conecta ou desconecta o selecionado.
+
+Ctrl+E conecta ou desconecta todos os ativos de uma vez. Se a conexão cair, o programa reconecta sozinho, espaçando as tentativas para o servidor não bloquear o seu IP. Se você desconectar de propósito, ele não reconecta até você mandar.
+
+### Gravação
+
+Ctrl+R inicia e para a gravação da programação em MP3.
+
+### Relay (outra transmissão ao vivo)
+
+O relay coloca no ar o som de outra transmissão, como um locutor fazendo programa de casa. Ctrl+K liga e desliga o relay na hora, usando o link padrão das configurações.
+
+Na playlist, use os comandos de relay (Ctrl+W):
+
+- **Abrir o relay:** abre a porta e fica vigiando. A programação segue normal até alguém entrar ao vivo. Quando a transmissão começa de verdade, ela assume o ar, com fade.
+- **Fechar o relay:** fecha a porta. Se houver alguém no ar, derruba e volta para a programação. É assim que se agenda o fim de um programa ao vivo sem ninguém na mesa.
+
+O link padrão, o fade de entrada e o título enviado aos ouvintes durante o relay ficam em Configurações do programa.
+
+## 7. Eventos agendados
+
+F3 abre os eventos agendados, que tocam coisas em horários marcados sem ninguém mexer. Os tipos são:
+
+- comerciais, a partir de um arquivo .seq;
+- troca de playlist, a partir de um arquivo .m3u8;
+- um arquivo de áudio;
+- uma pasta aleatória;
+- hora certa;
+- um comando.
+
+Para cada evento você escolhe as horas, o minuto (e outros minutos, se quiser repetir na mesma hora), o segundo e os dias da semana.
+
+Também escolhe quanto tempo o evento pode esperar a faixa atual terminar e o que fazer se esse tempo estourar. Enquanto espera, o programa nunca corta o que está tocando. Use "desistir" para o que pode ser perdido sem problema, como uma vinheta, e "tocar imediatamente" para o que é obrigatório, como a identificação da emissora ou o jornal na hora.
+
+Shift+F3 liga e desliga todos os eventos de uma vez, sem mexer em cada um.
+
+## 8. Volume e qualidade do som
+
+### Processador PC_broadcast
+
+O PowerCast já vem com o PC_broadcast, um processador de áudio feito para rádio. Ele deixa o som com volume e presença constantes e nivela as músicas automaticamente. Plugins DSP (Ctrl+Shift+P) liga e ajusta o processador.
+
+O PowerCast mede o volume de cada música no padrão EBU R128 e avisa o processador antes de ela tocar. Assim o nível certo já vale desde o primeiro segundo. As medidas são feitas em segundo plano e ficam guardadas. Elas acompanham o arquivo mesmo quando ele muda de pasta, e músicas novas na lista são medidas logo.
+
+### Normalizador
+
+Em Configurações do programa existe também um normalizador de volume próprio do PowerCast. Use o PC_broadcast **ou** o normalizador, não os dois juntos. Com o PC_broadcast ligado, deixe o normalizador desligado.
+
+### Outros plugins
+
+Em Plugins DSP você pode carregar plugins VST2 e VST3 na música e, separadamente, no microfone, como um redutor de ruído só para a voz. Os plugins VST3 instalados no Windows aparecem sozinhos na lista.
+
+### Microfone e mesa
+
+Em Configurações do programa você escolhe:
+
+- o microfone e se ele é estéreo;
+- se usa ASIO, que dá bem menos atraso, para mesas e interfaces de áudio;
+- quais plugins o microfone usa;
+- a entrada de linha da mesa externa;
+- o tempo de fade da trilha quando o microfone abre e o nível da trilha ao apertar T.
+
+### Transições entre faixas
+
+Também em Configurações do programa ficam:
+
+- o tempo de sobreposição entre as faixas;
+- a opção de não sobrepor faixas curtas, como vinhetas e locuções, que então tocam inteiras, com corte limpo;
+- o volume a partir do qual o programa considera que a faixa acabou, para a próxima entrar.
+
+O programa também corta sozinho o silêncio que sobra no fim das músicas.
+
+## 9. Não repetir artista nem música
+
+Na pasta aleatória e nas listas em modo aleatório, o sorteio evita repetir o mesmo artista e a mesma música dentro de um tempo mínimo. O padrão para artista é de 4 minutos, o mesmo do RadioBOSS. Os dois tempos ficam em Configurações do programa, em Pasta aleatória, não repetir. Se a pasta for pequena, o programa afrouxa a regra sozinho para o sorteio nunca travar.
+
+Vinhetas, chamadas e mensagens podem repetir à vontade. Marque esses itens com a tecla V na lista, ou com Ctrl+Shift+V. Eles aparecem na lista começando com [livre], ficam fora da regra e não ocupam a vez das músicas.
+
+## 10. Outras configurações
+
+Em Configurações do programa:
+
+- iniciar o programa junto com o Windows;
+- tocar a playlist e conectar a transmissão automaticamente ao abrir;
+- perguntar antes de sair;
+- falar em voz alta os erros importantes;
+- pular o silêncio do começo das vinhetas.
+
+O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre e volta ao ar. Em Programa ficam também o backup e a restauração. Você marca o que vai no backup: encoders, eventos agendados, configurações do programa, playlist principal e abas. Faça um backup antes de trocar de computador.
+
+## 11. Dúvidas comuns
+
+**O programa não abre depois de instalar.** Quase sempre é o Visual C++ da Microsoft faltando ou desatualizado. Instale pelo link oficial: https://aka.ms/vc14/vc_redist.x64.exe.
+
+**A janela de escolher arquivos demora para abrir pastas com muitas músicas.** Essa janela é do Windows, que lê as informações de cada arquivo. Use Programa, Acelerar a janela de abrir arquivos do Windows. Ela passa a mostrar só nome, data, tipo e tamanho, e a mudança pode ser desfeita.
+
+**Uma faixa saiu com volume diferente.** Confira se o normalizador está desligado quando o PC_broadcast estiver ligado (capítulo 8).
+
+**Onde fica o log?** O arquivo powercast_events_log.txt fica na pasta %APPDATA%\PowerCast Studio. Cole esse endereço na barra do Explorador de Arquivos. Ao relatar um problema na aba Issues deste repositório, anexe esse arquivo.
+
+## 12. Todos os atalhos
+
+### Letras (sem Ctrl)
+
+- M: microfone
+- T: abaixar ou restaurar a trilha
+- P: reproduzir
+- S: parar com fade
+- N: próxima faixa
+- A: faixa anterior
+- Q: enfileirar a faixa selecionada
+- V (na lista): pode repetir à vontade
+- R (na lista): renomear
+- 0 a 9: vinhetas rápidas
+- Vírgula e ponto: volume local (não vai ao ar)
+- Enter (na lista): tocar o item selecionado
+
+### Arquivo e lista
+
+- Ctrl+F: adicionar faixas
+- Ctrl+D: adicionar pasta aleatória
+- Ctrl+S: salvar a playlist
+- Ctrl+O: abrir playlist para editar
+- Ctrl+A (na lista): selecionar tudo
+- Delete: remover os itens selecionados
+- Ctrl+X, Ctrl+C e Ctrl+V: recortar, copiar e colar
+- Alt+seta para cima ou para baixo: mover o item
+- Ctrl+Q: tirar da fila
+- Ctrl+Shift+R: renomear
+- Ctrl+Shift+V: pode repetir à vontade
+- Ctrl+Espaço (na lista): marcar ou desmarcar o item sem perder os outros marcados
+- Aplicações ou Shift+F10: menu do item
+
+### Listas
+
+- Ctrl+I: inserir lista
+- Ctrl+H: inserir hora certa
+- Ctrl+Shift+H: escolher a pasta de horas e inserir
+- Shift+C: inserir comerciais
+- Ctrl+Shift+C: escolher o .seq de comerciais e inserir
+- F9: inserir pontes
+- Ctrl+F9: escolher a pasta das pontes
+- Ctrl+U: inserir pasta de fila
+- Ctrl+W: inserir comando
+- Ctrl+B: embaralhar
+- Ctrl+Shift+B: desfazer o embaralhamento
+
+### Reprodução e transmissão
+
+- Ctrl+ponto: parar na hora
+- Ctrl+E: conectar ou desconectar a transmissão
+- Ctrl+G: gerenciar encoders
+- Ctrl+R: gravação
+- Ctrl+K: relay
+- Ctrl+L: entrada de linha
+
+### Programa
+
+- F1: ajuda de atalhos
+- F2: tempo restante da faixa
+- Shift+F2: horário previsto da faixa selecionada
+- F3: eventos agendados
+- Shift+F3: ligar ou desligar todos os eventos
+- F4: abas de playlist
+- F5: ouvintes agora
+- F6: ir para a lista de reprodução
+- F7: pré-escuta
+- F8: duração da playlist
+- Shift+F8: situação geral
+- Ctrl+Tab e Ctrl+Shift+Tab: trocar de aba
+- Ctrl+J: vinhetas rápidas
+- Ctrl+P: configurações do programa
+- Ctrl+Shift+P: plugins DSP
