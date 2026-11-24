@@ -1,0 +1,16 @@
+﻿PowerCast Studio - automatizador de rádio acessível
+Desenvolvido por Leandro Souza.
+
+O PowerCast Studio é um programa gratuito.
+
+Você pode usar o programa e distribuir o instalador original à vontade,
+sem pagar nada.
+
+O programa não pode ser modificado: não é permitido alterar, descompilar
+ou redistribuir versões modificadas do programa ou do instalador.
+
+Baixe e atualize sempre pelo site oficial:
+www.leandross.com.br/PowerCast
+
+Cópias obtidas em outros lugares podem estar desatualizadas ou ter sido
+alteradas.

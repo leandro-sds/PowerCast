@@ -1,0 +1,7 @@
+PowerCast Studio 1.0.0 - primeira versão oficial
+
+- Pasta aleatória: as músicas de subpastas muito fundas (caminho com mais de 260 letras) não ficam mais de fora; se o Windows não deixar ler alguma subpasta, o motivo vai para o log.
+- Playlist de outro programa com uma linha apontando para uma pasta (por exemplo D:\Musicas\ ou D:\Musicas\*.*) agora vira pasta aleatória, com subpastas.
+- Atalhos revisados: Ctrl+F adiciona faixas, Ctrl+D adiciona pasta aleatória, Ctrl+A seleciona tudo na lista, Ctrl+S salva a playlist.
+- Volume: a medição de cada música segue o arquivo mesmo quando ele muda de pasta; músicas novas na lista e as próximas três são medidas antes de tocar; o processador PC_broadcast 3.8.3 não deixa mais vinheta sair baixa depois de música alta não medida.
+- Instalador avisa quando o Visual C++ da Microsoft está faltando ou é antigo demais.
