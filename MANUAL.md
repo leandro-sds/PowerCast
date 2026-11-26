@@ -1,6 +1,6 @@
 # Manual do PowerCast Studio
 
-Versão 1.0.0. Este manual explica como montar e colocar no ar a programação de uma rádio com o PowerCast Studio. Tudo pode ser feito pelo teclado, e o programa foi pensado para ser usado com leitor de telas, como o NVDA.
+Versão 1.0.2. Este manual explica como montar e colocar no ar a programação de uma rádio com o PowerCast Studio. Tudo pode ser feito pelo teclado, e o programa foi pensado para ser usado com leitor de telas, como o NVDA.
 
 A lista completa de atalhos fica no fim deste manual e também dentro do programa, na tecla F1.
 
@@ -15,15 +15,15 @@ A lista completa de atalhos fica no fim deste manual e também dentro do program
 7. Eventos agendados
 8. Volume e qualidade do som
 9. Não repetir artista nem música
-10. Outras configurações
-11. Dúvidas comuns
-12. Todos os atalhos
+10. Programas gravados (Gerar MP3)
+11. Outras configurações
+12. Dúvidas comuns
+13. Todos os atalhos
 
 ## 1. Instalação
 
-1. Baixe o instalador na página de versões (Releases) deste repositório ou em www.leandross.com.br/PowerCast.
+1. Baixe o instalador pelo link, que sempre traz a versão mais recente: https://github.com/leandro-sds/PowerCast/releases/latest/download/PowerCast_Studio_Setup.exe
 2. Execute o instalador e siga as telas. Ele funciona no Windows 10 e 11 de 64 bits.
-3. O PowerCast precisa do Visual C++ da Microsoft atualizado. Se ele faltar no computador, ou for uma versão antiga demais, o instalador avisa no final e oferece abrir o link oficial: https://aka.ms/vc14/vc_redist.x64.exe. Baixe, execute e clique em Instalar. Se ele disser que já está instalado, escolha Reparar.
 
 Para atualizar, basta instalar a versão nova por cima. Suas playlists, configurações e eventos continuam.
 
@@ -81,7 +81,7 @@ Ctrl+U insere uma pasta de fila, que toca e apaga. Cada vez que a programação 
 
 ### Comandos e pausas
 
-Ctrl+W insere um comando no meio da programação: conectar ou desconectar a transmissão, iniciar ou parar a gravação, abrir ou fechar o relay, ligar a entrada de linha, pausa de alguns segundos ou parar.
+Ctrl+W insere um comando no meio da programação: conectar ou desconectar a transmissão, iniciar ou parar a gravação, abrir ou fechar o relay, ligar a entrada de linha, pausa de alguns segundos, parar, ou dividir o MP3 aqui. Este último só vale ao gerar um programa gravado (capítulo 10); ao vivo, a playlist passa direto por ele.
 
 ### Organizar a lista
 
@@ -111,6 +111,10 @@ Funcionam com o foco na lista ou na janela, sem Ctrl:
 - **M:** abre e fecha o microfone.
 - **T:** abaixa e restaura a trilha, para falar por cima.
 - **Vírgula e ponto:** abaixam e erguem o volume local. Esse volume é só do seu fone ou caixa e não vai ao ar.
+- **Seta direita e seta esquerda**, na lista: avançam e voltam 5 segundos na faixa que está no ar. Com Shift, 30 segundos. O programa fala a nova posição. O avanço para 1 segundo antes de a próxima música entrar, para a passagem sair sempre mixada.
+- **H:** toca a locução da hora atual na hora, por cima do que está no ar, sem entrar na playlist. Apertar de novo corta. Vem desligada: ligue em Programa, Teclas de atalho (capítulo 11).
+
+Você pode desligar qualquer uma dessas teclas em Programa, Teclas de atalho (capítulo 11).
 
 ### Fila (tocar em seguida)
 
@@ -214,11 +218,34 @@ O programa também corta sozinho o silêncio que sobra no fim das músicas.
 
 ## 9. Não repetir artista nem música
 
-Na pasta aleatória e nas listas em modo aleatório, o sorteio evita repetir o mesmo artista e a mesma música dentro de um tempo mínimo. O padrão para artista é de 4 minutos, o mesmo do RadioBOSS. Os dois tempos ficam em Configurações do programa, em Pasta aleatória, não repetir. Se a pasta for pequena, o programa afrouxa a regra sozinho para o sorteio nunca travar.
+Na pasta aleatória e nas listas em modo aleatório, o sorteio evita repetir o mesmo artista e a mesma música dentro de um tempo mínimo. O padrão é de 20 minutos para o mesmo artista e 30 minutos para a mesma música. Os dois tempos ficam em Configurações do programa, em Pasta aleatória, não repetir. Se a pasta for pequena, o programa afrouxa a regra sozinho para o sorteio nunca travar.
 
 Vinhetas, chamadas e mensagens podem repetir à vontade. Marque esses itens com a tecla V na lista, ou com Ctrl+Shift+V. Eles aparecem na lista começando com [livre], ficam fora da regra e não ocupam a vez das músicas.
 
-## 10. Outras configurações
+## 10. Programas gravados (Gerar MP3)
+
+Em Arquivo, Gerar MP3 da playlist, o PowerCast grava a playlist da aba que você está vendo em MP3. É para quem faz programa gravado: monte o bloco musical com as vinhetas, gere o MP3 e depois abra num editor de áudio só para gravar as falas.
+
+- **O som sai como no ar:** mixagem entre as músicas, vinhetas curtas emendadas sem sobrepor, corte do silêncio no fim das faixas, equalizador e o processador PC_broadcast com o seu ajuste atual.
+- **O que entra:** faixas, pastas aleatórias e listas de inserção (sequência, aleatória e rotação). O sorteio das pastas segue as regras de não repetir artista nem música (capítulo 9).
+- **Pausa:** uma pausa na playlist vira silêncio do mesmo tamanho no MP3.
+- **O que fica de fora:** hora certa, os outros comandos e pasta de fila. Antes de começar, o programa avisa quais itens são.
+
+### Dividir em blocos
+
+Para sair um arquivo por bloco, insira o comando Dividir o MP3 aqui (Ctrl+W) no fim de cada bloco. Ao gerar, o programa pergunta o nome. Se você digitar "Manhã total", saem os arquivos Manhã total 01.mp3, Manhã total 02.mp3 e assim por diante. Sem nenhum ponto de divisão, sai um arquivo só, Manhã total.mp3. A última música de cada bloco toca inteira, sem se misturar com a do bloco seguinte.
+
+### A lista das músicas
+
+Junto dos arquivos sai uma lista em texto com os nomes das músicas de cada bloco, na ordem, pronta para o locutor anunciar. As vinhetas não entram na lista. Ao dar OK no aviso de que o MP3 está pronto, a lista abre no Bloco de Notas, ou no programa de texto que você usa.
+
+### Onde ficam e quanto demora
+
+Os arquivos ficam em Documentos, PowerCast Studio, Programas gerados. Se preferir escolher a pasta a cada vez, marque "Perguntar a pasta ao gerar MP3" em Configurações do programa. Nada é gravado por cima de um arquivo que já existe.
+
+A geração roda por trás, e você pode continuar usando o programa. O leitor de telas avisa o andamento a cada 10 por cento. Com a rádio parada, ela usa toda a velocidade do computador. Com algo no ar, anda mais devagar, para não atrapalhar a transmissão. Para cancelar, use o mesmo item do menu.
+
+## 11. Outras configurações
 
 Em Configurações do programa:
 
@@ -228,11 +255,11 @@ Em Configurações do programa:
 - falar em voz alta os erros importantes;
 - pular o silêncio do começo das vinhetas.
 
+Em Programa, Teclas de atalho, você liga e desliga cada tecla de operação: as letras, as vinhetas rápidas de 0 a 9, vírgula e ponto e as setas. Marque e desmarque com o espaço. Tecla desligada não faz nada, só dá um bipe curto. Os atalhos com Ctrl e as teclas F ficam sempre ligados.
+
 O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre e volta ao ar. Em Programa ficam também o backup e a restauração. Você marca o que vai no backup: encoders, eventos agendados, configurações do programa, playlist principal e abas. Faça um backup antes de trocar de computador.
 
-## 11. Dúvidas comuns
-
-**O programa não abre depois de instalar.** Quase sempre é o Visual C++ da Microsoft faltando ou desatualizado. Instale pelo link oficial: https://aka.ms/vc14/vc_redist.x64.exe.
+## 12. Dúvidas comuns
 
 **A janela de escolher arquivos demora para abrir pastas com muitas músicas.** Essa janela é do Windows, que lê as informações de cada arquivo. Use Programa, Acelerar a janela de abrir arquivos do Windows. Ela passa a mostrar só nome, data, tipo e tamanho, e a mudança pode ser desfeita.
 
@@ -240,7 +267,7 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 
 **Onde fica o log?** O arquivo powercast_events_log.txt fica na pasta %APPDATA%\PowerCast Studio. Cole esse endereço na barra do Explorador de Arquivos. Ao relatar um problema na aba Issues deste repositório, anexe esse arquivo.
 
-## 12. Todos os atalhos
+## 13. Todos os atalhos
 
 ### Letras (sem Ctrl)
 
@@ -254,7 +281,9 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 - V (na lista): pode repetir à vontade
 - R (na lista): renomear
 - 0 a 9: vinhetas rápidas
+- H: hora certa agora, por cima do que toca (vem desligada)
 - Vírgula e ponto: volume local (não vai ao ar)
+- Seta direita e esquerda (na lista): avançar e voltar 5 segundos na faixa no ar; com Shift, 30 segundos
 - Enter (na lista): tocar o item selecionado
 
 ### Arquivo e lista

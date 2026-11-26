@@ -6,13 +6,13 @@ Desenvolvido por Leandro Souza, da Rádio Maior Amor.
 
 ## Baixar
 
-Baixe o instalador na página de versões (Releases), ao lado direito desta página, ou no site oficial:
+Link para baixar, que sempre traz a versão mais recente:
 
-https://www.leandross.com.br/PowerCast
+https://github.com/leandro-sds/PowerCast/releases/latest/download/PowerCast_Studio_Setup.exe
 
-Requisitos: Windows 10 ou 11 de 64 bits. O programa precisa do Visual C++ da Microsoft atualizado. Se ele faltar, o instalador avisa e mostra o link oficial:
+As versões anteriores e o que mudou em cada uma ficam na página de versões (Releases), ao lado direito desta página. Também dá para baixar pelo site oficial: https://www.leandross.com.br/PowerCast
 
-https://aka.ms/vc14/vc_redist.x64.exe
+Requisito: Windows 10 ou 11 de 64 bits.
 
 ## O que ele faz
 
@@ -25,7 +25,8 @@ https://aka.ms/vc14/vc_redist.x64.exe
 - Microfone com abaixamento automático da trilha.
 - Nivelamento de volume das músicas com medição EBU R128, e processador de áudio PC_broadcast já incluído.
 - Suporte a plugins VST2 e VST3 e a placas ASIO.
-- Abas de playlist, pré-escuta, consulta de ouvintes, backup das configurações e guardião que reabre o programa se ele fechar sozinho.
+- Gerar MP3 da playlist para programas gravados, dividido em blocos, com a lista das músicas para o locutor anunciar.
+- Abas de playlist, pré-escuta, avançar e voltar na música pelas setas, teclas de atalho que você liga e desliga, consulta de ouvintes, backup das configurações e guardião que reabre o programa se ele fechar sozinho.
 
 O passo a passo completo está no [Manual](MANUAL.md). Os atalhos também ficam na ajuda do programa (tecla F1).
 
