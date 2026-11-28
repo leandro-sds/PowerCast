@@ -1,6 +1,6 @@
 # Manual do PowerCast Studio
 
-Versão 1.0.2. Este manual explica como montar e colocar no ar a programação de uma rádio com o PowerCast Studio. Tudo pode ser feito pelo teclado, e o programa foi pensado para ser usado com leitor de telas, como o NVDA.
+Versão 1.0.3. Este manual explica como montar e colocar no ar a programação de uma rádio com o PowerCast Studio. Tudo pode ser feito pelo teclado, e o programa foi pensado para ser usado com leitor de telas, como o NVDA.
 
 A lista completa de atalhos fica no fim deste manual e também dentro do programa, na tecla F1.
 
@@ -88,7 +88,7 @@ Ctrl+W insere um comando no meio da programação: conectar ou desconectar a tra
 - **Mover:** Alt+seta para cima ou para baixo move o item. Para mover para longe, recorte com Ctrl+X, selecione o destino e cole com Ctrl+V.
 - **Copiar e colar:** Ctrl+C e Ctrl+V.
 - **Remover:** Delete remove os itens selecionados. Ctrl+A seleciona todos.
-- **Renomear:** R ou Ctrl+Shift+R muda o nome que aparece na lista. O arquivo no disco e o título enviado aos ouvintes não mudam.
+- **Renomear:** Ctrl+F2 muda o nome que aparece na lista. O arquivo no disco e o título enviado aos ouvintes não mudam.
 - **Embaralhar:** Ctrl+B mistura as músicas (só as selecionadas, se houver; com a lista tocando, só as que vêm depois da atual). Ctrl+Shift+B desfaz.
 - **Menu do item:** a tecla Aplicações, ou Shift+F10, abre um menu com as ações do item selecionado.
 
@@ -112,6 +112,7 @@ Funcionam com o foco na lista ou na janela, sem Ctrl:
 - **T:** abaixa e restaura a trilha, para falar por cima.
 - **Vírgula e ponto:** abaixam e erguem o volume local. Esse volume é só do seu fone ou caixa e não vai ao ar.
 - **Seta direita e seta esquerda**, na lista: avançam e voltam 5 segundos na faixa que está no ar. Com Shift, 30 segundos. O programa fala a nova posição. O avanço para 1 segundo antes de a próxima música entrar, para a passagem sair sempre mixada.
+- **R:** repete a faixa atual. Quando ela acaba, toca de novo, até você apertar R outra vez. O programa fala "Repetir faixa ligado" ou "desligado". A tecla N continua pulando para a próxima.
 - **H:** toca a locução da hora atual na hora, por cima do que está no ar, sem entrar na playlist. Apertar de novo corta. Vem desligada: ligue em Programa, Teclas de atalho (capítulo 11).
 
 Você pode desligar qualquer uma dessas teclas em Programa, Teclas de atalho (capítulo 11).
@@ -279,7 +280,7 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 - A: faixa anterior
 - Q: enfileirar a faixa selecionada
 - V (na lista): pode repetir à vontade
-- R (na lista): renomear
+- R: repetir a faixa atual, até apertar R de novo
 - 0 a 9: vinhetas rápidas
 - H: hora certa agora, por cima do que toca (vem desligada)
 - Vírgula e ponto: volume local (não vai ao ar)
@@ -297,7 +298,7 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 - Ctrl+X, Ctrl+C e Ctrl+V: recortar, copiar e colar
 - Alt+seta para cima ou para baixo: mover o item
 - Ctrl+Q: tirar da fila
-- Ctrl+Shift+R: renomear
+- Ctrl+F2 (na lista): renomear
 - Ctrl+Shift+V: pode repetir à vontade
 - Ctrl+Espaço (na lista): marcar ou desmarcar o item sem perder os outros marcados
 - Aplicações ou Shift+F10: menu do item
