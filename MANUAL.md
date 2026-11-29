@@ -2,7 +2,7 @@
 
 Versão 1.0.3. Este manual explica como montar e colocar no ar a programação de uma rádio com o PowerCast Studio. Tudo pode ser feito pelo teclado, e o programa foi pensado para ser usado com leitor de telas, como o NVDA.
 
-A lista completa de atalhos fica no fim deste manual e também dentro do programa, na tecla F1.
+A lista completa de atalhos fica no fim deste manual e também dentro do programa, na tecla F1. Este manual também abre pelo próprio programa, no menu Ajuda, Manual do programa, mesmo sem internet.
 
 ## Sumário
 
@@ -205,7 +205,10 @@ Em Configurações do programa você escolhe:
 - se usa ASIO, que dá bem menos atraso, para mesas e interfaces de áudio;
 - quais plugins o microfone usa;
 - a entrada de linha da mesa externa;
-- o tempo de fade da trilha quando o microfone abre e o nível da trilha ao apertar T.
+- o tempo de fade da trilha quando o microfone abre e o nível da trilha ao apertar T;
+- se você ouve o próprio microfone no retorno do estúdio.
+
+**Ouvir o microfone no retorno do estúdio:** marcada, que é o padrão, você se ouve no fone ou na caixa, como sempre. Desmarcada, o estúdio recebe tudo menos a sua voz. O que vai ao ar e a gravação continuam com o microfone normalmente. A mudança vale ao reabrir o programa. Ela não funciona quando o microfone passa pelos mesmos plugins da música (opção "Aplicar plugins também no microfone"), porque ali voz e música já chegam misturadas. Se você continuar se ouvindo com a opção desmarcada, confira se o Windows está com "Escutar este dispositivo" ligado nas propriedades do microfone, ou se o microfone ou a mesa têm retorno direto.
 
 ### Transições entre faixas
 
@@ -257,6 +260,12 @@ Em Configurações do programa:
 - pular o silêncio do começo das vinhetas.
 
 Em Programa, Teclas de atalho, você liga e desliga cada tecla de operação: as letras, as vinhetas rápidas de 0 a 9, vírgula e ponto e as setas. Marque e desmarque com o espaço. Tecla desligada não faz nada, só dá um bipe curto. Os atalhos com Ctrl e as teclas F ficam sempre ligados.
+
+### Atualizações
+
+Ao abrir, o PowerCast verifica se há versão nova. Se houver, e nada estiver no ar, aparece uma janela com as novidades e três botões: Baixar agora, Lembrar depois e Ignorar esta versão. Com algo no ar, o programa só fala o aviso, sem abrir janela. Você pode verificar quando quiser em Ajuda, Verificar atualizações. Para desligar o aviso ao abrir, desmarque "Avisar ao abrir quando houver versão nova" em Configurações do programa. Para atualizar, feche o PowerCast e instale a versão nova por cima: playlists e configurações continuam.
+
+### Guardião e backup
 
 O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre e volta ao ar. Em Programa ficam também o backup e a restauração. Você marca o que vai no backup: encoders, eventos agendados, configurações do programa, playlist principal e abas. Faça um backup antes de trocar de computador.
 
@@ -328,7 +337,7 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 
 ### Programa
 
-- F1: ajuda de atalhos
+- F1: ajuda de atalhos (o manual completo fica em Ajuda, Manual do programa)
 - F2: tempo restante da faixa
 - Shift+F2: horário previsto da faixa selecionada
 - F3: eventos agendados
