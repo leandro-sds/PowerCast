@@ -290,6 +290,7 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 - Q: enfileirar a faixa selecionada
 - V (na lista): pode repetir à vontade
 - R: repetir a faixa atual, até apertar R de novo
+- B: parar após a faixa atual (B de novo cancela)
 - 0 a 9: vinhetas rápidas
 - H: hora certa agora, por cima do que toca (vem desligada)
 - Vírgula e ponto: volume local (não vai ao ar)

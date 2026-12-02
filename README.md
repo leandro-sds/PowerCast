@@ -10,7 +10,7 @@ Link para baixar, que sempre traz a versão mais recente:
 
 https://github.com/leandro-sds/PowerCast/releases/latest/download/PowerCast_Studio_Setup.exe
 
-As versões anteriores e o que mudou em cada uma ficam na página de versões (Releases), ao lado direito desta página. Também dá para baixar pelo site oficial: https://www.leandross.com.br/PowerCast
+As versões anteriores e o que mudou em cada uma ficam na página de versões (Releases), ao lado direito desta página. Também dá para baixar pelo site oficial: https://leandross.com.br/programas/powercast-studio/
 
 Requisito: Windows 10 ou 11 de 64 bits.
 
