@@ -230,7 +230,7 @@ Vinhetas, chamadas e mensagens podem repetir à vontade. Marque esses itens com 
 
 Em Arquivo, Gerar MP3 da playlist, o PowerCast grava a playlist da aba que você está vendo em MP3. É para quem faz programa gravado: monte o bloco musical com as vinhetas, gere o MP3 e depois abra num editor de áudio só para gravar as falas.
 
-- **O som sai como no ar:** mixagem entre as músicas, vinhetas curtas emendadas sem sobrepor, corte do silêncio no fim das faixas, equalizador e o processador PC_broadcast com o seu ajuste atual.
+- **O som:** mixagem entre as músicas, vinhetas curtas emendadas sem sobrepor, corte do silêncio no fim das faixas e o volume de cada música nivelado. Os plugins (como o PC_broadcast) ficam de fora, e por isso a geração é bem rápida. Para o MP3 sair com o processamento do ar, marque "Usar os plugins ao gerar MP3" em Configurações do programa; aí demora bem mais.
 - **O que entra:** faixas, pastas aleatórias e listas de inserção (sequência, aleatória e rotação). O sorteio das pastas segue as regras de não repetir artista nem música (capítulo 9).
 - **Pausa:** uma pausa na playlist vira silêncio do mesmo tamanho no MP3.
 - **O que fica de fora:** hora certa, os outros comandos e pasta de fila. Antes de começar, o programa avisa quais itens são.
