@@ -292,6 +292,7 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 - R: repetir a faixa atual, até apertar R de novo
 - B: parar após a faixa atual (B de novo cancela)
 - Ctrl+Shift+M: modo manual. O programa nunca avança sozinho: Enter num item toca aquele item e para no fim dele (uma sequência de comerciais vai até o fim). A seleção já desce para o próximo item. Eventos agendados continuam entrando e param no fim. Ctrl+Shift+M de novo desliga.
+- Ctrl+Alt+Shift+P: esconder o PowerCast. Ele some da tela, do Alt+Tab e da barra de tarefas, mas continua tocando, transmitindo e rodando os eventos. Para mostrar de novo, aperte Ctrl+Alt+Shift+P (funciona com o foco em qualquer programa), dê Enter no ícone do PowerCast na área de notificação (Windows+B) ou abra o PowerCast de novo pelo atalho. Também fica no menu Programa.
 - 0 a 9: vinhetas rápidas
 - H: hora certa agora, por cima do que toca (vem desligada)
 - Vírgula e ponto: volume local (não vai ao ar)
