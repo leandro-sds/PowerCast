@@ -113,7 +113,7 @@ Funcionam com o foco na lista ou na janela, sem Ctrl:
 - **Vírgula e ponto:** abaixam e erguem o volume local. Esse volume é só do seu fone ou caixa e não vai ao ar.
 - **Seta direita e seta esquerda**, na lista: avançam e voltam 5 segundos na faixa que está no ar. Com Shift, 30 segundos. O programa fala a nova posição. O avanço para 1 segundo antes de a próxima música entrar, para a passagem sair sempre mixada.
 - **R:** repete a faixa atual. Quando ela acaba, toca de novo, até você apertar R outra vez. O programa fala "Repetir faixa ligado" ou "desligado". A tecla N continua pulando para a próxima.
-- **H:** toca a locução da hora atual na hora, por cima do que está no ar, sem entrar na playlist. Apertar de novo corta. Vem desligada: ligue em Programa, Teclas de atalho (capítulo 11).
+- **H:** toca a locução da hora atual na hora, por cima do que está no ar, sem entrar na playlist. Apertar de novo corta (o Esc também corta). Vem desligada: ligue em Programa, Teclas de atalho (capítulo 11).
 
 Você pode desligar qualquer uma dessas teclas em Programa, Teclas de atalho (capítulo 11).
 
@@ -123,7 +123,7 @@ Q coloca a faixa selecionada para tocar logo depois da atual. Selecione várias 
 
 ### Vinhetas rápidas
 
-As teclas 0 a 9, no teclado numérico ou na fileira de cima, tocam uma vinheta na hora, por cima do que está no ar, como um cart de estúdio. Apertar de novo a mesma tecla, com ela ainda tocando, corta a vinheta. Configure em Ctrl+J. Cada tecla pode ter:
+As teclas 0 a 9, no teclado numérico ou na fileira de cima, tocam uma vinheta na hora, por cima do que está no ar, como um cart de estúdio. Apertar de novo a mesma tecla, com ela ainda tocando, faz a vinheta voltar ao começo na hora (dá para fazer "Bra, bra, bra, Brasil"). Esc corta todas as vinhetas que estiverem tocando, sem mexer na música. Teclas diferentes tocam juntas. Configure em Ctrl+J. Cada tecla pode ter:
 
 - um arquivo único;
 - uma lista de arquivos, que sorteia ou reveza entre eles;
