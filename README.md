@@ -30,6 +30,10 @@ Requisito: Windows 10 ou 11 de 64 bits.
 
 O passo a passo completo está no [Manual](MANUAL.md). Os atalhos também ficam na ajuda do programa (tecla F1).
 
+## Apoie o projeto
+
+O PowerCast Studio é gratuito. Se ele é útil para você e quiser apoiar o desenvolvimento, é só acessar [leandross.com.br/colabore](https://leandross.com.br/colabore/).
+
 ## Licença
 
 O PowerCast Studio é gratuito. Você pode usar o programa e distribuir o instalador original à vontade. Não é permitido modificar, descompilar ou redistribuir versões alteradas. Veja o arquivo LICENCA.txt.

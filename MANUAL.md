@@ -355,3 +355,7 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 - Ctrl+J: vinhetas rápidas
 - Ctrl+P: configurações do programa
 - Ctrl+Shift+P: plugins DSP
+
+## Apoie o projeto
+
+O PowerCast Studio é gratuito. Se ele é útil para você e quiser apoiar o desenvolvimento, é só acessar [leandross.com.br/colabore](https://leandross.com.br/colabore/). No programa, o mesmo link fica no menu Ajuda, Colaborar com o desenvolvimento.
