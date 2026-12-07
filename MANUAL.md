@@ -129,6 +129,8 @@ As teclas 0 a 9, no teclado numérico ou na fileira de cima, tocam uma vinheta n
 - uma lista de arquivos, que sorteia ou reveza entre eles;
 - uma pasta de mensagens, que toca o recado mais antigo e o apaga, ótima para recados de ouvintes.
 
+São até 9 páginas de 10 vinhetas cada, ou seja, até 90. Alt+1 a Alt+9 escolhem a página, e o programa fala o número e o nome dela. Daí em diante, as teclas 0 a 9 tocam as vinhetas daquela página. Em Ctrl+J, escolha a página no topo da janela e, se quiser, dê um nome a ela, por exemplo "Comerciais". Ao abrir, o programa começa sempre na página 1.
+
 ### Pré-escuta
 
 F7, na lista, toca o item selecionado só no seu fone, sem ir ao ar. Antes, escolha o dispositivo de pré-escuta em Configurações do programa. Ele precisa ser diferente da placa de som principal.
@@ -294,6 +296,8 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 - Ctrl+Shift+M: modo manual. O programa nunca avança sozinho: Enter num item toca aquele item e para no fim dele (uma sequência de comerciais vai até o fim). A seleção já desce para o próximo item. Eventos agendados continuam entrando e param no fim. Ctrl+Shift+M de novo desliga.
 - Ctrl+Alt+Shift+P: esconder o PowerCast. Ele some da tela, do Alt+Tab e da barra de tarefas, mas continua tocando, transmitindo e rodando os eventos. Para mostrar de novo, aperte Ctrl+Alt+Shift+P (funciona com o foco em qualquer programa), dê Enter no ícone do PowerCast na área de notificação (Windows+B) ou abra o PowerCast de novo pelo atalho. Também fica no menu Programa.
 - 0 a 9: vinhetas rápidas
+- Alt+1 a Alt+9: página das vinhetas rápidas
+- Barra de espaços (na lista): pausar a música no ponto em que está, e continuar dali. A transmissão segue conectada, mandando silêncio. Vem desligada; ligue em Programa, Teclas de atalho.
 - H: hora certa agora, por cima do que toca (vem desligada)
 - Vírgula e ponto: volume local (não vai ao ar)
 - Seta direita e esquerda (na lista): avançar e voltar 5 segundos na faixa no ar; com Shift, 30 segundos
