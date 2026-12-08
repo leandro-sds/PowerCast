@@ -129,7 +129,7 @@ As teclas 0 a 9, no teclado numérico ou na fileira de cima, tocam uma vinheta n
 - uma lista de arquivos, que sorteia ou reveza entre eles;
 - uma pasta de mensagens, que toca o recado mais antigo e o apaga, ótima para recados de ouvintes.
 
-São até 9 páginas de 10 vinhetas cada, ou seja, até 90. Alt+1 a Alt+9 escolhem a página, e o programa fala o número e o nome dela. Daí em diante, as teclas 0 a 9 tocam as vinhetas daquela página. Em Ctrl+J, escolha a página no topo da janela e, se quiser, dê um nome a ela, por exemplo "Comerciais". Ao abrir, o programa começa sempre na página 1.
+São até 9 páginas de 10 vinhetas cada, ou seja, até 90. Alt+1 a Alt+9 escolhem a página, e o programa fala o número e o nome dela. Daí em diante, as teclas 0 a 9 tocam as vinhetas daquela página. Em Ctrl+J, escolha a página no topo da janela e, se quiser, dê um nome a ela, por exemplo "Comerciais". Ao abrir, o programa volta na última página usada.
 
 ### Pré-escuta
 
