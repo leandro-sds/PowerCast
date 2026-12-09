@@ -128,7 +128,7 @@ Q coloca a faixa selecionada para tocar logo depois da atual. Selecione várias 
 As teclas 0 a 9, no teclado numérico ou na fileira de cima, tocam uma vinheta na hora, por cima do que está no ar, como um cart de estúdio. Apertar de novo a mesma tecla, com ela ainda tocando, faz a vinheta voltar ao começo na hora (dá para fazer "Bra, bra, bra, Brasil"). Esc corta todas as vinhetas que estiverem tocando, sem mexer na música. Teclas diferentes tocam juntas. Configure em Ctrl+J. Cada tecla pode ter:
 
 - um arquivo único;
-- uma lista de arquivos, que sorteia ou reveza entre eles;
+- uma pasta de vinhetas: a cada toque, toca uma vinheta da pasta, sorteada (aleatório) ou uma de cada vez em ordem alfabética (rotação). Para acrescentar ou tirar vinhetas, basta copiar ou apagar arquivos na pasta;
 - uma pasta de mensagens, que toca o recado mais antigo e o apaga, ótima para recados de ouvintes.
 
 São até 9 páginas de 10 vinhetas cada, ou seja, até 90. Alt+1 a Alt+9 escolhem a página, e o programa fala o número e o nome dela. Daí em diante, as teclas 0 a 9 tocam as vinhetas daquela página. Em Ctrl+J, escolha a página no topo da janela e, se quiser, dê um nome a ela, por exemplo "Comerciais". Ao abrir, o programa volta na última página usada.
