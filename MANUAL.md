@@ -34,7 +34,7 @@ Para colocar a rádio no ar pela primeira vez:
 1. **Escolha a placa de som.** Abra Programa, Configurações do programa (Ctrl+P). Em Dispositivos de áudio, escolha a placa de som de saída e o microfone. Trocar de dispositivo exige reiniciar o programa.
 2. **Cadastre o servidor de transmissão.** Abra Transmissão, Gerenciar encoders (Ctrl+G) e adicione um encoder com os dados que o seu provedor de streaming passou: protocolo (Icecast ou Shoutcast), servidor, porta, ponto de montagem, usuário, senha, bitrate e formato. Deixe marcado como ativo.
 3. **Monte a playlist.** Adicione músicas com Ctrl+F ou uma pasta aleatória com Ctrl+D.
-4. **Entre no ar.** Aperte Ctrl+E. O programa conecta os encoders ativos e, se nada estiver tocando, começa pelo primeiro item da playlist.
+4. **Entre no ar.** Aperte Ctrl+E. O programa conecta os encoders ativos. Se a opção "Reproduzir a playlist automaticamente ao conectar" estiver marcada e nada estiver tocando, ele também começa pelo primeiro item da playlist; desmarcada, só conecta, e você dá o play quando quiser.
 
 ## 3. A janela principal
 
