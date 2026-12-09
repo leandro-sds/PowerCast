@@ -348,6 +348,7 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 ### Programa
 
 - F1: ajuda de atalhos (o manual completo fica em Ajuda, Manual do programa)
+- Shift+F1: novidades da versão (aparecem sozinhas uma vez depois de cada atualização)
 - F2: tempo restante da faixa
 - Shift+F2: horário previsto da faixa selecionada
 - F3: eventos agendados
