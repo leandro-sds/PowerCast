@@ -210,6 +210,7 @@ Em Configurações do programa você escolhe:
 - quais plugins o microfone usa;
 - a entrada de linha da mesa externa;
 - o tempo de fade da trilha quando o microfone abre e o nível da trilha ao apertar T;
+- a opção Fechar o microfone após subir a trilha: um reforço para quem esquece o microfone aberto. Com ela marcada, depois do T que sobe a trilha, o microfone fecha sozinho no tempo escolhido (de 1 a 5 segundos) e o programa avisa "microfone fechado". Apertar T de novo ou usar o M antes disso cancela. Abrir o microfone continua sendo só pelo M;
 - se você ouve o próprio microfone no retorno do estúdio.
 
 **Ouvir o microfone no retorno do estúdio:** marcada, que é o padrão, você se ouve no fone ou na caixa, como sempre. Desmarcada, o estúdio recebe tudo menos a sua voz. O que vai ao ar e a gravação continuam com o microfone normalmente. A mudança vale ao reabrir o programa. Ela não funciona quando o microfone passa pelos mesmos plugins da música (opção "Aplicar plugins também no microfone"), porque ali voz e música já chegam misturadas. Se você continuar se ouvindo com a opção desmarcada, confira se o Windows está com "Escutar este dispositivo" ligado nas propriedades do microfone, ou se o microfone ou a mesa têm retorno direto.
