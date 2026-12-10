@@ -81,7 +81,7 @@ Ctrl+U insere uma pasta de fila, que toca e apaga. Cada vez que a programação 
 
 ### Comandos e pausas
 
-Ctrl+W insere um comando no meio da programação: conectar ou desconectar a transmissão, iniciar ou parar a gravação, abrir ou fechar o relay, ligar a entrada de linha, pausa de alguns segundos, parar, ou dividir o MP3 aqui. Este último só vale ao gerar um programa gravado (capítulo 10); ao vivo, a playlist passa direto por ele.
+Ctrl+W insere um comando no meio da programação: conectar ou desconectar a transmissão, iniciar ou parar a gravação, abrir ou fechar o relay, ligar a entrada de linha, pausa de alguns segundos, parar, ou dividir o MP3 aqui. Este último só vale ao gerar um programa gravado (capítulo 10); ao vivo, a playlist passa direto por ele. Se você der Enter num comando ou numa pausa cronometrada enquanto uma música toca, a música sai com o mesmo fade da tecla S e só depois o comando roda.
 
 O comando Trocar playlist pede um arquivo de playlist (.m3u8). Quando a programação chega nele, essa playlist passa a ser a principal e toca desde o início, emendando normalmente com o que acabou de tocar. Serve para depois de uma pregação, palestra ou programa sem duração certa, quando não dá para marcar o horário de um evento. Se o arquivo não existir ou estiver vazio, o programa avisa e segue a playlist atual.
 
