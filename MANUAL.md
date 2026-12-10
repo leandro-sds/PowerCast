@@ -31,7 +31,7 @@ Para atualizar, basta instalar a versão nova por cima. Suas playlists, configur
 
 Para colocar a rádio no ar pela primeira vez:
 
-1. **Escolha a placa de som.** Abra Programa, Configurações do programa (Ctrl+P). Em Saída de som, escolha a placa de som; em Microfone, o microfone. Trocar de dispositivo exige reiniciar o programa.
+1. **Escolha a placa de som.** Abra Programa, Configurações do programa (Ctrl+P). Em Som e transmissão, escolha a placa de som; em Microfone, o microfone. Trocar de dispositivo exige reiniciar o programa.
 2. **Cadastre o servidor de transmissão.** Abra Transmissão, Gerenciar encoders (Ctrl+G) e adicione um encoder com os dados que o seu provedor de streaming passou: protocolo (Icecast ou Shoutcast), servidor, porta, ponto de montagem, usuário, senha, bitrate e formato. Deixe marcado como ativo.
 3. **Monte a playlist.** Adicione músicas com Ctrl+F ou uma pasta aleatória com Ctrl+D.
 4. **Entre no ar.** Aperte Ctrl+E. O programa conecta os encoders ativos. Se a opção "Reproduzir a playlist automaticamente ao conectar" estiver marcada e nada estiver tocando, ele também começa pelo primeiro item da playlist; desmarcada, só conecta, e você dá o play quando quiser.
@@ -155,7 +155,7 @@ Ctrl+E conecta ou desconecta todos os ativos de uma vez. Se a conexão cair, o p
 
 ### Fonte da transmissão: mixer ou captura da placa
 
-Em Configurações do programa, no grupo Transmissão, a opção "Fonte da transmissão e da gravação" tem duas escolhas:
+Em Configurações do programa, no grupo Som e transmissão (o primeiro da tela), a opção "Fonte da transmissão e da gravação" tem duas escolhas:
 
 - **Mixer do PowerCast**, o padrão: vai ao ar e para a gravação só o que o PowerCast toca (músicas, vinhetas, microfone, linha e relay). O leitor de telas, os sons do Windows e o volume do Windows não entram.
 - **Tudo que sai da placa de som**: vai ao ar tudo o que a placa de saída do PowerCast tocar, venha de qualquer programa, como a captura do RadioBOSS. O leitor de telas também vai, se estiver nessa placa: deixe o NVDA em outra placa ou fone. O volume dessa placa no Windows e o volume do retorno do PowerCast passam a valer no ar, e o microfone precisa estar no retorno (o programa marca essa opção sozinho).
@@ -268,7 +268,7 @@ A geração roda por trás, e você pode continuar usando o programa. O leitor d
 Em Configurações do programa:
 
 - iniciar o programa junto com o Windows;
-- tocar a playlist automaticamente ao abrir (conectar ao abrir e tocar ao conectar ficam no grupo Transmissão);
+- tocar a playlist automaticamente ao abrir, conectar a transmissão automaticamente ao abrir e tocar a playlist automaticamente ao conectar;
 - perguntar antes de sair;
 - falar em voz alta os erros importantes;
 - pular o silêncio do começo das vinhetas.
