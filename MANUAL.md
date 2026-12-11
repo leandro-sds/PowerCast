@@ -151,7 +151,7 @@ F7, na lista, toca o item selecionado só no seu fone, sem ir ao ar. Antes, esco
 
 Em Ctrl+G você cadastra um ou mais servidores, por exemplo o do site e o de um aplicativo. Cada um tem servidor, porta, ponto de montagem, senha, bitrate, formato (MP3, ou AAC com o FFmpeg) e os dados que aparecem para os ouvintes: nome da rádio, gênero, descrição e site. Dentro dessa tela, Espaço marca o encoder como ativo e Enter conecta ou desconecta o selecionado.
 
-Ctrl+E conecta ou desconecta todos os ativos de uma vez. Se a conexão cair, o programa reconecta sozinho, espaçando as tentativas para o servidor não bloquear o seu IP. Se você desconectar de propósito, ele não reconecta até você mandar.
+Ctrl+E conecta ou desconecta todos os ativos de uma vez. Se a conexão cair, o programa reconecta sozinho, espaçando as tentativas para o servidor não bloquear o seu IP. Se você desconectar de propósito, ele não reconecta até você mandar. Se o servidor estiver ocupado quando você apertar Ctrl+E (outro locutor no ar no mesmo ponto), o programa avisa e fica tentando a cada 3 segundos, sem desistir, para entrar assim que o ponto ficar livre. Para parar de tentar, desconecte.
 
 ### Fonte da transmissão: mixer ou captura da placa
 
