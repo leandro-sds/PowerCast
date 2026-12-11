@@ -271,6 +271,7 @@ Em Configurações do programa:
 - tocar a playlist automaticamente ao abrir, conectar a transmissão automaticamente ao abrir e tocar a playlist automaticamente ao conectar;
 - perguntar antes de sair;
 - falar em voz alta os erros importantes;
+- abaixar a trilha enquanto toca uma vinheta rápida (de "Não abaixar", o padrão, até 15%): a trilha desce com o fade da tecla T e volta quando nenhuma vinheta estiver tocando; se o T também estiver abaixando, vale o nível mais baixo;
 - pular o silêncio do começo das vinhetas.
 
 Em Programa, Teclas de atalho, você liga e desliga cada tecla de operação: as letras, as vinhetas rápidas de 0 a 9, vírgula e ponto e as setas. Marque e desmarque com o espaço. Tecla desligada não faz nada, só dá um bipe curto. Os atalhos com Ctrl e as teclas F ficam sempre ligados.
