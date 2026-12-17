@@ -144,6 +144,7 @@ F7, na lista, toca o item selecionado só no seu fone, sem ir ao ar. Antes, esco
 - **F8:** a duração total da playlist e, se ela estiver no ar, quanto falta e a que horas termina.
 - **Shift+F8:** a situação geral, ou seja, o que está tocando, encoders conectados, gravação, relay e microfone.
 - **F5:** quantos ouvintes estão na rádio agora.
+- **F12:** histórico do ar: o que tocou, quando e se tocou inteiro.
 
 ## 6. Transmissão, gravação e relay
 
@@ -193,6 +194,14 @@ Para cada evento você escolhe as horas, o minuto (e outros minutos, se quiser r
 Também escolhe quanto tempo o evento pode esperar a faixa atual terminar e o que fazer se esse tempo estourar. Enquanto espera, o programa nunca corta o que está tocando. Use "desistir" para o que pode ser perdido sem problema, como uma vinheta, e "tocar imediatamente" para o que é obrigatório, como a identificação da emissora ou o jornal na hora.
 
 Shift+F3 liga e desliga todos os eventos de uma vez, sem mexer em cada um.
+
+### Histórico do ar
+
+F12 (ou o menu Programa) abre o histórico do ar: tudo o que foi ao ar, separado do log de erros. Serve para mostrar ao anunciante que o comercial entrou e para conferir se um programa agendado entrou mesmo.
+
+Cada linha diz a hora em que o item entrou, o nome, o tipo, de onde veio (a aba, o bloco ou o evento), a duração e se tocou inteiro ou foi interrompido. Entram músicas e arquivos da playlist, comerciais e blocos, hora certa, vinhetas rápidas, comandos e pausas, o microfone, a entrada de linha e o link ao vivo (com o horário de abrir e de fechar) e as aberturas e fechamentos do programa. Cada agendamento mostra a hora em que entrou de verdade, ou o motivo de não ter entrado.
+
+A tela abre na lista, no item mais recente. Com Shift+Tab você chega ao período (últimas 24 horas, hoje, ontem, 7 dias, 30 dias, este mês, mês passado ou um dia específico), ao que mostrar (por exemplo, só comerciais) e à busca, onde você digita o nome do anunciante. Ctrl+S salva um relatório do que a lista está mostrando: em .csv, que abre no Excel, ou em .txt. O histórico fica guardado por um ano.
 
 ## 8. Volume e qualidade do som
 
@@ -365,6 +374,7 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 - Shift+F3: ligar ou desligar todos os eventos
 - F4: abas de playlist
 - F5: ouvintes agora
+- F12: histórico do ar
 - F6: ir para a lista de reprodução
 - F7: pré-escuta
 - F8: duração da playlist
