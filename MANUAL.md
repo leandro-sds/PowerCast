@@ -226,12 +226,26 @@ Em Configurações do programa você escolhe:
 - o microfone e se ele é estéreo;
 - se usa ASIO, que dá bem menos atraso, para mesas e interfaces de áudio;
 - quais plugins o microfone usa;
-- a entrada de linha da mesa externa;
+- a entrada de linha da mesa externa e a saída para os convidados;
 - o tempo de fade da trilha quando o microfone abre e o nível da trilha ao apertar T;
 - a opção Fechar o microfone após subir a trilha: um reforço para quem esquece o microfone aberto. Com ela marcada, depois do T que sobe a trilha, o microfone fecha sozinho no tempo escolhido (de 1 a 5 segundos) e o programa avisa "microfone fechado". Apertar T de novo ou usar o M antes disso cancela. Abrir o microfone continua sendo só pelo M;
 - se você ouve o próprio microfone no retorno do estúdio.
 
 **Ouvir o microfone no retorno do estúdio:** marcada, que é o padrão, você se ouve no fone ou na caixa, como sempre. Desmarcada, o estúdio recebe tudo menos a sua voz. O que vai ao ar e a gravação continuam com o microfone normalmente. A mudança vale ao reabrir o programa. Ela não funciona quando o microfone passa pelos mesmos plugins da música (opção "Aplicar plugins também no microfone"), porque ali voz e música já chegam misturadas. Se você continuar se ouvindo com a opção desmarcada, confira se o Windows está com "Escutar este dispositivo" ligado nas propriedades do microfone, ou se o microfone ou a mesa têm retorno direto.
+
+### Convidados pelo Meet ou telefone
+
+Para pôr convidados no ar por Google Meet, Zoom ou telefone no computador, eles entram pela entrada de linha. Mas eles também precisam ouvir você e a programação, e não podem ouvir a si mesmos: receberiam a própria voz de volta, atrasada (eco), e poderia dar microfonia. A Saída para os convidados resolve isso: por ela sai a música, as vinhetas e o seu microfone, nunca a entrada de linha. O que vai ao ar não muda em nada.
+
+Você precisa de duas placas virtuais (por exemplo, as do VB-Cable A+B ou do VoiceMeeter). A ligação fica assim:
+
+1. No Meet, em Configurações, Áudio, escolha como alto-falante a placa virtual A.
+2. No PowerCast, em Configurações do programa, escolha a placa virtual A como Entrada de linha.
+3. Ainda nas Configurações, em Saída para os convidados, escolha a placa virtual B. Reabra o programa.
+4. No Meet, escolha a placa virtual B como microfone.
+5. Você continua ouvindo tudo pela sua placa de sempre. Abra a entrada de linha com Ctrl+L quando os convidados forem ao ar.
+
+Os convidados ouvem a trilha baixar e subir com a tecla T, como no ar. A música chega para eles sem o processamento do PC_broadcast, só para acompanhar. Peça para usarem fone: se a música sair na caixa de som deles, o microfone deles capta e ela volta ao ar com atraso pela entrada de linha. O log registra quando a saída liga e se a placa deles anda mais devagar que a sua.
 
 ### Transições entre faixas
 
