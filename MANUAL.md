@@ -140,7 +140,7 @@ F7, na lista, toca o item selecionado só no seu fone, sem ir ao ar. Antes, esco
 ### Informações faladas
 
 - **F2:** quanto falta para a faixa atual acabar.
-- **Shift+F2**, na lista: a que horas a faixa selecionada deve começar.
+- **Shift+F2**, na lista: a que horas a faixa selecionada deve começar, com os segundos e quanto falta. A conta é a mesma que o programa faz ao tocar: desconta o silêncio do começo e do fim de cada arquivo e a mixagem entre as faixas, e inclui o resto do bloco que está tocando. Quando há pasta aleatória ainda não sorteada ou lista aleatória no caminho, o horário sai aproximado, só com hora e minuto.
 - **F8:** a duração total da playlist e, se ela estiver no ar, quanto falta e a que horas termina.
 - **Shift+F8:** a situação geral, ou seja, o que está tocando, encoders conectados, gravação, relay e microfone.
 - **F5:** quantos ouvintes estão na rádio agora.
