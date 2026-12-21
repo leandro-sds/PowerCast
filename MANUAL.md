@@ -85,13 +85,15 @@ Ctrl+W insere um comando no meio da programação: conectar ou desconectar a tra
 
 O comando Trocar playlist pede um arquivo de playlist (.m3u8). Quando a programação chega nele, essa playlist passa a ser a principal e toca desde o início, emendando normalmente com o que acabou de tocar. Serve para depois de uma pregação, palestra ou programa sem duração certa, quando não dá para marcar o horário de um evento. Se o arquivo não existir ou estiver vazio, o programa avisa e segue a playlist atual.
 
+O comando Embaralhar a lista e voltar ao começo vai no fim da lista. Quando a programação chega nele, as músicas e as pastas acima dele são embaralhadas do mesmo jeito do Ctrl+B, e a programação volta ao primeiro item. O comando fica sempre no fim, e a cada volta a lista toca numa ordem nova, passando por todas as músicas e pastas uma vez. Serve, por exemplo, para uma lista feita de uma pasta por artista. Se ele for colocado como primeiro item, embaralha e segue do item seguinte. E se a lista ficar girando só em comandos, sem nenhuma música para tocar, a programação para sozinha e avisa, em vez de travar o computador.
+
 ### Organizar a lista
 
 - **Mover:** Alt+seta para cima ou para baixo move o item. Para mover para longe, recorte com Ctrl+X, selecione o destino e cole com Ctrl+V.
 - **Copiar e colar:** Ctrl+C e Ctrl+V.
 - **Remover:** Delete remove os itens selecionados. Ctrl+A seleciona todos.
 - **Renomear:** Ctrl+F2 muda o nome que aparece na lista. O arquivo no disco e o título enviado aos ouvintes não mudam.
-- **Embaralhar:** Ctrl+B mistura as músicas (só as selecionadas, se houver; com a lista tocando, só as que vêm depois da atual). Ctrl+Shift+B desfaz.
+- **Embaralhar:** Ctrl+B mistura as músicas e as pastas aleatórias (só as selecionadas, se houver; com a lista tocando, só as que vêm depois da atual). A ordem nova afasta o mesmo artista, ou a mesma pasta, pelo tempo de "não repetir artista", e quem acabou de tocar não volta logo no começo. Hora certa, comandos, pausas, listas, pontes (F9) e vinhetas ficam no lugar: só as músicas trocam de posição, e cada uma continua seguida da sua ponte. Ctrl+Shift+B desfaz.
 - **Menu do item:** a tecla Aplicações, ou Shift+F10, abre um menu com as ações do item selecionado.
 
 ### Salvar e abrir playlists
@@ -187,13 +189,33 @@ F3 abre os eventos agendados, que tocam coisas em horários marcados sem ningué
 - um arquivo de áudio;
 - uma pasta aleatória;
 - hora certa;
-- um comando.
+- um comando;
+- uma cadeia de rádio (veja abaixo).
 
 Para cada evento você escolhe as horas, o minuto (e outros minutos, se quiser repetir na mesma hora), o segundo e os dias da semana.
 
-Também escolhe quanto tempo o evento pode esperar a faixa atual terminar e o que fazer se esse tempo estourar. Enquanto espera, o programa nunca corta o que está tocando. Use "desistir" para o que pode ser perdido sem problema, como uma vinheta, e "tocar imediatamente" para o que é obrigatório, como a identificação da emissora ou o jornal na hora.
+Também escolhe quanto tempo o evento pode esperar a faixa atual terminar e o que fazer se esse tempo estourar. Enquanto espera, o programa nunca corta o que está tocando. Use "desistir" para o que pode ser perdido sem problema, como uma vinheta, e "tocar imediatamente" para o que é obrigatório, como a identificação da emissora ou o jornal na hora. Com a espera em 0, o evento entra na hora marcada: o que estiver tocando baixa com fade e o evento entra, sem esperar.
 
 Shift+F3 liga e desliga todos os eventos de uma vez, sem mexer em cada um.
+
+### Cadeia de rádio
+
+A cadeia põe no ar o som de outra rádio, da hora de início até a hora de término, sem ninguém mexer. Serve, por exemplo, para transmitir o programa de outra emissora. É diferente do relay: o relay espera um locutor se conectar; a cadeia vai buscar a outra rádio.
+
+1. Em F3, adicione um evento e escolha o tipo "Cadeia de rádio".
+2. Em "Link da rádio", cole o endereço do streaming. Valem links de Icecast e Shoutcast (MP3 ou AAC) e links HLS, terminados em .m3u8.
+3. Em "Quando", marque a hora e o minuto em que ela começa, logo depois a hora e o minuto de término, e então os dias da semana. A cadeia pode passar da meia-noite: de 23:00 até 01:00 ela dura 2 horas.
+4. Na espera, como em qualquer evento: 0 (o padrão da cadeia) entra na hora, com a música baixando em fade. Com 1 minuto ou mais, a cadeia espera a música que está tocando acabar, até esse tempo; se estourar, "tocar imediatamente" faz ela entrar assim mesmo, e "desistir" cancela a cadeia daquela vez.
+
+Durante a cadeia, a lista fica parada. O som da outra rádio passa pelo PC_broadcast, obedece ao volume da trilha e à tecla T, e vai também para os convidados. O nome do evento aparece para os ouvintes. O microfone continua funcionando. Os eventos que vencerem durante a cadeia seguem a regra de cada um: os de "desistir" são cancelados quando o tempo de espera estoura; os de "tocar imediatamente" também são cancelados, porque nunca cortam a cadeia.
+
+Na hora de término, o som da outra rádio baixa e a programação continua no item seguinte. Para sair antes, use Ctrl+Shift+K (menu Transmissão) ou a tecla N. Enter num item também encerra a cadeia e toca o item.
+
+Se a outra rádio não responder em 30 segundos, ou cair no meio, a programação segue e o programa tenta de novo a cada 15 segundos até a hora de término. Quando o sinal volta, a cadeia retorna sozinha. Se o locutor estiver ao vivo pelo relay, a cadeia espera ele sair; se o locutor se conectar durante a cadeia, ele entra quando ela terminar.
+
+Se o programa for aberto (ou reaberto pelo guardião) no meio do horário de uma cadeia, ela entra na hora. Tudo fica no histórico do ar, em "Cadeias de rádio": quando entrou, quando saiu, quedas e falhas.
+
+Links HLS chegam com 15 a 30 segundos de atraso em relação ao ar da outra rádio; isso é normal nesse tipo de transmissão. Lembre-se de que retransmitir outra emissora precisa da autorização dela.
 
 ### Histórico do ar
 
@@ -330,6 +352,7 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 - R: repetir a faixa atual, até apertar R de novo
 - B: parar após a faixa atual (B de novo cancela)
 - Ctrl+Shift+M: modo manual. O programa nunca avança sozinho: Enter num item toca aquele item e para no fim dele (uma sequência de comerciais vai até o fim). A seleção já desce para o próximo item. Eventos agendados continuam entrando e param no fim. Ctrl+Shift+M de novo desliga.
+- Menu Reprodução, Aleatório: sorteia o próximo item da lista em vez de seguir a ordem. Repetir lista: volta ao começo quando a lista acaba. As duas escolhas ficam salvas para a próxima vez que o programa abrir.
 - Ctrl+Alt+Shift+P: esconder o PowerCast. Ele some da tela, do Alt+Tab e da barra de tarefas, mas continua tocando, transmitindo e rodando os eventos. Para mostrar de novo, aperte Ctrl+Alt+Shift+P (funciona com o foco em qualquer programa), dê Enter no ícone do PowerCast na área de notificação (Windows+B) ou abra o PowerCast de novo pelo atalho. Também fica no menu Programa.
 - 0 a 9: vinhetas rápidas
 - Alt+1 a Alt+9: página das vinhetas rápidas
@@ -376,6 +399,7 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 - Ctrl+G: gerenciar encoders
 - Ctrl+R: gravação
 - Ctrl+K: relay
+- Ctrl+Shift+K: encerrar a cadeia de rádio agora
 - Ctrl+L: entrada de linha
 
 ### Programa
