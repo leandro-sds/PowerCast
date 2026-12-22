@@ -49,7 +49,7 @@ Selecione um item antes de adicionar algo novo, seja faixa, pasta, lista, hora o
 
 ### Faixas
 
-Ctrl+F abre a janela para escolher arquivos de áudio. São aceitos MP3, OGG, Opus, WAV, FLAC, M4A, AAC, WMA, MP2, AIFF e APE. Um arquivo .seq escolhido aqui entra como um único bloco pronto.
+Ctrl+F abre a janela para escolher arquivos de áudio. São aceitos MP3, OGG, Opus, WAV, FLAC, M4A, AAC, WMA, MP2, AIFF e APE. Um arquivo .seq escolhido aqui entra como um único bloco pronto. Um arquivo .rot (lista de rotação) entra como um único item: cada vez que a programação passa por ele, toca um só arquivo, o seguinte da lista, e só repete depois de passar por todos. Serve para vinhetas e chamadas. A posição da rotação é uma por arquivo .rot: o mesmo .rot colocado em vários lugares da programação avança a mesma roda, e ela continua de onde parou quando o programa é fechado e aberto. Se você acrescentar um item ao .rot, ele já entra na rotação.
 
 ### Pasta aleatória
 
@@ -98,7 +98,7 @@ O comando Embaralhar a lista e voltar ao começo vai no fim da lista. Quando a p
 
 ### Salvar e abrir playlists
 
-Ctrl+S salva a playlist. Você escolhe entre playlist padrão (.m3u8) ou lista de comerciais e sequência (.seq). Ctrl+O abre uma playlist para editar, trocando a lista atual pelos itens do arquivo.
+Ctrl+S salva a playlist. Você escolhe entre playlist padrão (.m3u8), lista de comerciais e sequência (.seq) ou lista de rotação (.rot). Ctrl+O abre uma playlist para editar, trocando a lista atual pelos itens do arquivo.
 
 O PowerCast também lê playlists exportadas do RadioBOSS, incluindo pasta aleatória, hora certa, pausas, comandos, entrada de linha e relay.
 
