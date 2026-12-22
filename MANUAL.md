@@ -49,7 +49,7 @@ Selecione um item antes de adicionar algo novo, seja faixa, pasta, lista, hora o
 
 ### Faixas
 
-Ctrl+F abre a janela para escolher arquivos de áudio. São aceitos MP3, OGG, Opus, WAV, FLAC, M4A, AAC, WMA, MP2, AIFF e APE. Um arquivo .seq escolhido aqui entra como um único bloco pronto. Um arquivo .rot (lista de rotação) entra como um único item: cada vez que a programação passa por ele, toca um só arquivo, o seguinte da lista, e só repete depois de passar por todos. Serve para vinhetas e chamadas. A posição da rotação é uma por arquivo .rot: o mesmo .rot colocado em vários lugares da programação avança a mesma roda, e ela continua de onde parou quando o programa é fechado e aberto. Se você acrescentar um item ao .rot, ele já entra na rotação.
+Ctrl+F abre a janela para escolher arquivos de áudio. São aceitos MP3, OGG, Opus, WAV, FLAC, M4A, AAC, WMA, MP2, AIFF e APE. Um arquivo .seq escolhido aqui entra como um único bloco pronto. Um arquivo .rot (lista de rotação) entra como um único item: cada vez que a programação passa por ele, toca um só arquivo, o seguinte da lista, e só repete depois de passar por todos. Serve para vinhetas e chamadas. A posição da rotação é uma por arquivo .rot: o mesmo .rot colocado em vários lugares da programação avança a mesma roda, e ela continua de onde parou quando o programa é fechado e aberto. Se você acrescentar um item ao .rot, ele já entra na rotação. Um .rot também pode ser o arquivo de um evento (F3), dos tipos Comerciais ou Playlist: quando o evento entra, toca um só arquivo, o próximo da mesma rotação, e a programação continua.
 
 ### Pasta aleatória
 
