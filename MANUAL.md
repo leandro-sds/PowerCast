@@ -123,7 +123,7 @@ Você pode desligar qualquer uma dessas teclas em Programa, Teclas de atalho (ca
 
 ### Fila (tocar em seguida)
 
-Q coloca a faixa selecionada para tocar logo depois da atual. Selecione várias para enfileirar todas, na ordem. A fila é uma só para todas as abas: a lista mostra a posição de cada item, como "Na fila (2ª)", contando o que foi marcado nas outras abas, e o programa fala a posição ao marcar. Uma faixa pode ser marcada mais de uma vez: marcando 03, 05, 01 e 03 de novo, toca 03, 05, 01, 03 e depois segue a programação. Ctrl+Q tira todas as marcações do item.
+Q coloca a faixa selecionada para tocar logo depois da atual. Selecione várias para enfileirar todas, na ordem. A fila é uma só para todas as abas: a lista mostra a posição de cada item, como "Na fila (2ª)", contando o que foi marcado nas outras abas, e o programa fala a posição ao marcar. Uma faixa pode ser marcada mais de uma vez: marcando 03, 05, 01 e 03 de novo, toca 03, 05, 01, 03 e depois segue a programação. Ctrl+Q tira todas as marcações do item. As marcações valem enquanto o programa está aberto: ao fechar e abrir de novo, a fila do Q começa vazia. A exceção é quando o Guardião reabre o programa depois de um travamento, porque aí a rádio volta exatamente como estava, com a fila junto.
 
 ### Vinhetas rápidas
 
