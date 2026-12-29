@@ -38,7 +38,7 @@ Para colocar a rádio no ar pela primeira vez:
 
 ## 3. A janela principal
 
-- **Lista de reprodução.** É onde fica a programação. A tecla F6 leva o foco direto para ela, de qualquer lugar da janela. Use as setas para cima e para baixo. No primeiro e no último item o programa toca um bip discreto, em vez de repetir a fala: agudo no início da lista, grave no fim.
+- **Lista de reprodução.** É onde fica a programação. A tecla F6 leva o foco direto para ela, de qualquer lugar da janela. Use as setas para cima e para baixo. No primeiro e no último item o programa toca um bip discreto, em vez de repetir a fala: agudo no início da lista, grave no fim. Quem prefere sem som desmarca "Tocar um bip ao chegar no início e no fim da lista" em Configurações do programa.
 - **Abas de playlist.** Ficam no topo da janela, como num navegador. Você pode ter várias playlists abertas, por exemplo uma para cada programa. Ctrl+Tab e Ctrl+Shift+Tab trocam a aba que você está vendo e editando. Só uma aba fica no ar por vez. Tocar com Enter um item de outra aba faz essa aba assumir o ar na hora, com fade. A tecla F4 cria, renomeia e remove abas.
 - **Controles de volume e equalizador.** Com Tab você chega aos controles de volume da trilha, volume do microfone, volume da entrada de linha (Alt+I, de 0 a 200%, muda na hora mesmo com a linha no ar), volume das vinhetas rápidas e equalizador (graves, médios e agudos). Ajuste com as setas.
 - **Botão de entrada de linha.** Liga e desliga a mesa externa, se houver uma configurada. O atalho é Ctrl+L.
