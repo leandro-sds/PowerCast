@@ -90,6 +90,7 @@ O comando Embaralhar a lista e voltar ao começo vai no fim da lista. Quando a p
 ### Organizar a lista
 
 - **Mover:** Alt+seta para cima ou para baixo move o item. Para mover para longe, recorte com Ctrl+X, selecione o destino e cole com Ctrl+V.
+- **Desfazer:** Ctrl+Z desfaz a última mudança na playlist que está na tela: adicionar, remover, recortar, colar, mover, embaralhar, limpar, abrir outra playlist, inserir pontes, renomear e marcar como pode repetir à vontade. Apertando de novo, desfaz a anterior, até 50 passos. Ctrl+Y refaz. O programa fala o que desfez. A música no ar não para, cada aba tem o seu histórico, e ele vale enquanto o programa está aberto. As marcações do Q não entram: para tirá-las, use Ctrl+Q.
 - **Copiar e colar:** Ctrl+C e Ctrl+V.
 - **Remover:** Delete remove os itens selecionados. Ctrl+A seleciona todos.
 - **Renomear:** Ctrl+F2 muda o nome que aparece na lista. O arquivo no disco e o título enviado aos ouvintes não mudam.
@@ -377,6 +378,7 @@ O PowerCast tem um guardião: se o programa travar ou fechar sozinho, ele reabre
 - Ctrl+A (na lista): selecionar tudo
 - Delete: remover os itens selecionados
 - Ctrl+X, Ctrl+C e Ctrl+V: recortar, copiar e colar
+- Ctrl+Z e Ctrl+Y: desfazer e refazer mudanças na playlist
 - Alt+seta para cima ou para baixo: mover o item
 - Ctrl+Q: tirar da fila
 - Ctrl+F2 (na lista): renomear
