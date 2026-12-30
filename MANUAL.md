@@ -169,6 +169,10 @@ A troca vale na hora, sem desconectar. Se a captura falhar ou a placa sumir, a t
 
 Ctrl+R inicia e para a gravação da programação em MP3.
 
+Para gravar sem precisar lembrar, marque "Gravar automaticamente quando houver som", no menu Transmissão. O programa fica esperando: quando entra som no ar (música, microfone, entrada de linha ou relay), começa a gravar sozinho, já com os 2 segundos anteriores, para não cortar o começo. Depois de 10 segundos de silêncio, fecha o arquivo e volta a esperar; no próximo som, abre outro. Pausas menores ficam no mesmo arquivo.
+
+Os arquivos se chamam "Automatica", com a data e a hora, e ficam na mesma pasta das gravações do Ctrl+R (se você nunca escolheu uma, é Documentos, PowerCast Studio, Gravacoes). Com som sem parar, começa um arquivo novo a cada 4 horas. Em MP3 de 128 kbps, cada hora ocupa cerca de 58 MB: numa rádio 24 horas no ar, é quase 1,4 GB por dia, e os arquivos antigos não são apagados. Se restarem menos de 500 MB no disco, a gravação automática para e avisa. A opção fica salva ao fechar o programa, e funciona junto com o Ctrl+R.
+
 ### Relay (outra transmissão ao vivo)
 
 O relay coloca no ar o som de outra transmissão, como um locutor fazendo programa de casa. Ctrl+K liga e desliga o relay na hora, usando o link padrão das configurações.
