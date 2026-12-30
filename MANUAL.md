@@ -245,6 +245,8 @@ Em Configurações do programa existe também um normalizador de volume próprio
 
 Em Plugins DSP você pode carregar plugins VST2 e VST3 na música e, separadamente, no microfone, como um redutor de ruído só para a voz. Os plugins VST3 instalados no Windows aparecem sozinhos na lista.
 
+Se um plugin ficar desajustado, abra a configuração dele e use o botão "Voltar TODOS os parâmetros ao padrão". Quem já tinha o plugin em uso continua com os ajustes que salvou, mesmo quando uma versão nova traz outro padrão de fábrica; o botão também serve para passar a usar o padrão novo.
+
 ### Microfone e mesa
 
 Em Configurações do programa você escolhe:
