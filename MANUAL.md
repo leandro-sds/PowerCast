@@ -69,7 +69,7 @@ Shift+C insere, logo depois do item selecionado, os comerciais do arquivo .seq j
 
 ### Locução de hora certa
 
-Ctrl+H insere a hora certa na posição selecionada. Quando a programação chega nesse item, o programa procura na pasta de horas o arquivo do minuto exato, no formato 08H15M.mp3 (8 horas e 15 minutos, sempre com dois dígitos). Se não houver arquivo para aquele minuto, ele segue para o próximo item sem erro. Ctrl+Shift+H escolhe ou troca a pasta de horas.
+Ctrl+H insere a hora certa na posição selecionada. Quando a programação chega nesse item, o programa procura na pasta de horas o arquivo do minuto exato, no formato 08H15M.mp3 (8 horas e 15 minutos, sempre com dois dígitos). Se não houver arquivo para aquele minuto, ele segue para o próximo item sem erro. Ctrl+Shift+H escolhe ou troca a pasta de horas. O programa também aceita o outro padrão do RadioBOSS, com a hora e os minutos em arquivos separados: HRS08.mp3 e MIN15.mp3. Os dois tocam emendados, como uma locução só. Na hora cheia toca apenas o arquivo da hora terminado em O, como HRS08_O.mp3, sem o dos minutos; se ele não existir, toca o HRS08.mp3. O padrão é reconhecido pela pasta escolhida. Se a pasta tiver os dois, o programa pergunta qual usar.
 
 ### Pontes
 
